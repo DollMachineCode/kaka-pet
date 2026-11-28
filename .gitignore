@@ -1,0 +1,9 @@
+bin/
+obj/
+*.exe
+*.pdb
+*.user
+.vs/
+.idea/
+*.log
+kaka_*.log
